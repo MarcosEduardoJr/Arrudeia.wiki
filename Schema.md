@@ -8,10 +8,12 @@
 
 **Authentication:**
 * Firebase: Used for authentication and user management. Provides a robust and scalable solution for authentication.
+
 **Android App:**
-Developed to offer an optimized experience to Android device users.
+* Developed to offer an optimized experience to Android device users.
+
 **Infrastructure:**
-* Google Cloud Platform (GCP) : Used to host and manage the application backend. Offers scalability, security, and reliability.
+* Google Cloud Platform (GCP): Used to host and manage the application backend. Offers scalability, security, and reliability.
 
 
 **Benefits:**
