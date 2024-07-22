@@ -1,4 +1,4 @@
-<img src="https://github.com/MarcosEduardoJr/Arrudeia/blob/main/showcase/bigpicture.png" width="400"/> 
+<img src="https://github.com/MarcosEduardoJr/Arrudeia/blob/master/showcase/bigpicture.png?raw=trueg" width="400"/> 
  
 **Backend:**
 * Framework: FastAPI with GraphQL.
